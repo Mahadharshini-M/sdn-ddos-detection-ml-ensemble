@@ -1,0 +1,635 @@
+{
+  "active_default_dataset": "cic_ddos2019",
+  "datasets": {
+    "cic_ddos2019": {
+      "id": "cic_ddos2019",
+      "name": "CIC-DDoS2019 Benchmark Dataset",
+      "organization": "Canadian Institute for Cybersecurity (UNB)",
+      "year": 2019,
+      "description": "Gold standard DDoS benchmark covering modern reflection and exploitation vectors (SYN, UDP, DNS, LDAP, NetBIOS, MSSQL, PortScan).",
+      "total_samples": 2500,
+      "test_samples": 500,
+      "attack_distribution": {
+        "NORMAL": 225,
+        "DDoS-Syn": 48,
+        "DDoS-UDP": 46,
+        "DDoS-DNS": 52,
+        "DDoS-LDAP": 44,
+        "DDoS-NetBIOS": 42,
+        "DDoS-MSSQL": 25,
+        "PortScan": 18
+      },
+      "models": {
+        "Decision Tree": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy_pct": 100.0,
+          "precision_pct": 100.0,
+          "recall_pct": 100.0,
+          "f1_score_pct": 100.0,
+          "confusion_matrix": {
+            "true_negative": 197,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 303
+          },
+          "matrix_raw": [
+            [
+              197,
+              0
+            ],
+            [
+              0,
+              303
+            ]
+          ],
+          "name": "Decision Tree"
+        },
+        "Random Forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy_pct": 100.0,
+          "precision_pct": 100.0,
+          "recall_pct": 100.0,
+          "f1_score_pct": 100.0,
+          "confusion_matrix": {
+            "true_negative": 197,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 303
+          },
+          "matrix_raw": [
+            [
+              197,
+              0
+            ],
+            [
+              0,
+              303
+            ]
+          ],
+          "name": "Random Forest"
+        },
+        "KNN": {
+          "accuracy": 0.994,
+          "precision": 0.9902,
+          "recall": 1.0,
+          "f1_score": 0.9951,
+          "accuracy_pct": 99.4,
+          "precision_pct": 99.02,
+          "recall_pct": 100.0,
+          "f1_score_pct": 99.51,
+          "confusion_matrix": {
+            "true_negative": 194,
+            "false_positive": 3,
+            "false_negative": 0,
+            "true_positive": 303
+          },
+          "matrix_raw": [
+            [
+              194,
+              3
+            ],
+            [
+              0,
+              303
+            ]
+          ],
+          "name": "KNN"
+        },
+        "Voting Ensemble": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy_pct": 100.0,
+          "precision_pct": 100.0,
+          "recall_pct": 100.0,
+          "f1_score_pct": 100.0,
+          "confusion_matrix": {
+            "true_negative": 197,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 303
+          },
+          "matrix_raw": [
+            [
+              197,
+              0
+            ],
+            [
+              0,
+              303
+            ]
+          ],
+          "name": "Voting Ensemble"
+        }
+      }
+    },
+    "caida": {
+      "id": "caida",
+      "name": "CAIDA DDoS 2007 Benchmark Dataset",
+      "organization": "Center for Applied Internet Data Analysis (UC San Diego)",
+      "year": 2007,
+      "description": "Pioneering volumetric DDoS benchmark capturing massive backbone-level TCP SYN and ICMP flood attacks.",
+      "total_samples": 2000,
+      "test_samples": 400,
+      "attack_distribution": {
+        "NORMAL": 192,
+        "CAIDA-TCP-SYN-Flood": 140,
+        "CAIDA-ICMP-Flood": 68
+      },
+      "models": {
+        "Decision Tree": {
+          "accuracy": 0.9975,
+          "precision": 0.9951,
+          "recall": 1.0,
+          "f1_score": 0.9976,
+          "accuracy_pct": 99.75,
+          "precision_pct": 99.51,
+          "recall_pct": 100.0,
+          "f1_score_pct": 99.76,
+          "confusion_matrix": {
+            "true_negative": 194,
+            "false_positive": 1,
+            "false_negative": 0,
+            "true_positive": 205
+          },
+          "matrix_raw": [
+            [
+              194,
+              1
+            ],
+            [
+              0,
+              205
+            ]
+          ],
+          "name": "Decision Tree"
+        },
+        "Random Forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy_pct": 100.0,
+          "precision_pct": 100.0,
+          "recall_pct": 100.0,
+          "f1_score_pct": 100.0,
+          "confusion_matrix": {
+            "true_negative": 195,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 205
+          },
+          "matrix_raw": [
+            [
+              195,
+              0
+            ],
+            [
+              0,
+              205
+            ]
+          ],
+          "name": "Random Forest"
+        },
+        "KNN": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy_pct": 100.0,
+          "precision_pct": 100.0,
+          "recall_pct": 100.0,
+          "f1_score_pct": 100.0,
+          "confusion_matrix": {
+            "true_negative": 195,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 205
+          },
+          "matrix_raw": [
+            [
+              195,
+              0
+            ],
+            [
+              0,
+              205
+            ]
+          ],
+          "name": "KNN"
+        },
+        "Voting Ensemble": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy_pct": 100.0,
+          "precision_pct": 100.0,
+          "recall_pct": 100.0,
+          "f1_score_pct": 100.0,
+          "confusion_matrix": {
+            "true_negative": 195,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 205
+          },
+          "matrix_raw": [
+            [
+              195,
+              0
+            ],
+            [
+              0,
+              205
+            ]
+          ],
+          "name": "Voting Ensemble"
+        }
+      }
+    },
+    "nsl_kdd": {
+      "id": "nsl_kdd",
+      "name": "NSL-KDD Benchmark Dataset (KDDTrain+ / KDDTest+)",
+      "organization": "Canadian Institute for Cybersecurity (UNB)",
+      "year": 2009,
+      "description": "Foundational intrusion & DDoS benchmark with redundancy-reduced KDDTrain+ and KDDTest+ splits. Evaluates DoS (Neptune, Smurf, Teardrop, Pod, Back), Probe (Satan, IPsweep, Portsweep), U2R, and R2L/Sybil.",
+      "total_samples": 2500,
+      "test_samples": 500,
+      "attack_distribution": {
+        "NORMAL": 215,
+        "Neptune (SYN Flood)": 135,
+        "Smurf (ICMP Echo)": 52,
+        "Satan (Scan/Probe)": 36,
+        "IPsweep (ICMP Scan)": 28,
+        "Portsweep (TCP Scan)": 18,
+        "Teardrop (UDP DoS)": 10,
+        "Pod (Ping of Death)": 6
+      },
+      "models": {
+        "Decision Tree": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy_pct": 100.0,
+          "precision_pct": 100.0,
+          "recall_pct": 100.0,
+          "f1_score_pct": 100.0,
+          "confusion_matrix": {
+            "true_negative": 229,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 271
+          },
+          "matrix_raw": [
+            [
+              229,
+              0
+            ],
+            [
+              0,
+              271
+            ]
+          ],
+          "name": "Decision Tree"
+        },
+        "Random Forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy_pct": 100.0,
+          "precision_pct": 100.0,
+          "recall_pct": 100.0,
+          "f1_score_pct": 100.0,
+          "confusion_matrix": {
+            "true_negative": 229,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 271
+          },
+          "matrix_raw": [
+            [
+              229,
+              0
+            ],
+            [
+              0,
+              271
+            ]
+          ],
+          "name": "Random Forest"
+        },
+        "KNN": {
+          "accuracy": 0.996,
+          "precision": 0.9963,
+          "recall": 0.9963,
+          "f1_score": 0.9963,
+          "accuracy_pct": 99.6,
+          "precision_pct": 99.63,
+          "recall_pct": 99.63,
+          "f1_score_pct": 99.63,
+          "confusion_matrix": {
+            "true_negative": 228,
+            "false_positive": 1,
+            "false_negative": 1,
+            "true_positive": 270
+          },
+          "matrix_raw": [
+            [
+              228,
+              1
+            ],
+            [
+              1,
+              270
+            ]
+          ],
+          "name": "KNN"
+        },
+        "Voting Ensemble": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy_pct": 100.0,
+          "precision_pct": 100.0,
+          "recall_pct": 100.0,
+          "f1_score_pct": 100.0,
+          "confusion_matrix": {
+            "true_negative": 229,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 271
+          },
+          "matrix_raw": [
+            [
+              229,
+              0
+            ],
+            [
+              0,
+              271
+            ]
+          ],
+          "name": "Voting Ensemble"
+        }
+      }
+    },
+    "sdn_openflow": {
+      "id": "sdn_openflow",
+      "name": "SDN OpenFlow Native Telemetry Dataset",
+      "organization": "Mininet 2.3 + Ryu OpenFlow 1.3 Controller",
+      "year": 2024,
+      "description": "Native OpenFlow switch flow table statistics (OFPFlowStatsRequest) polled without deep packet inspection overhead.",
+      "total_samples": 2000,
+      "test_samples": 400,
+      "attack_distribution": {
+        "NORMAL": 185,
+        "TCP-SYN": 110,
+        "UDP-Flood": 75,
+        "ICMP-Flood": 30
+      },
+      "models": {
+        "Decision Tree": {
+          "accuracy": 0.9975,
+          "precision": 1.0,
+          "recall": 0.9953,
+          "f1_score": 0.9977,
+          "accuracy_pct": 99.75,
+          "precision_pct": 100.0,
+          "recall_pct": 99.53,
+          "f1_score_pct": 99.77,
+          "confusion_matrix": {
+            "true_negative": 185,
+            "false_positive": 0,
+            "false_negative": 1,
+            "true_positive": 214
+          },
+          "matrix_raw": [
+            [
+              185,
+              0
+            ],
+            [
+              1,
+              214
+            ]
+          ],
+          "name": "Decision Tree"
+        },
+        "Random Forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy_pct": 100.0,
+          "precision_pct": 100.0,
+          "recall_pct": 100.0,
+          "f1_score_pct": 100.0,
+          "confusion_matrix": {
+            "true_negative": 185,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 215
+          },
+          "matrix_raw": [
+            [
+              185,
+              0
+            ],
+            [
+              0,
+              215
+            ]
+          ],
+          "name": "Random Forest"
+        },
+        "KNN": {
+          "accuracy": 0.9975,
+          "precision": 1.0,
+          "recall": 0.9953,
+          "f1_score": 0.9977,
+          "accuracy_pct": 99.75,
+          "precision_pct": 100.0,
+          "recall_pct": 99.53,
+          "f1_score_pct": 99.77,
+          "confusion_matrix": {
+            "true_negative": 185,
+            "false_positive": 0,
+            "false_negative": 1,
+            "true_positive": 214
+          },
+          "matrix_raw": [
+            [
+              185,
+              0
+            ],
+            [
+              1,
+              214
+            ]
+          ],
+          "name": "KNN"
+        },
+        "Voting Ensemble": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "accuracy_pct": 100.0,
+          "precision_pct": 100.0,
+          "recall_pct": 100.0,
+          "f1_score_pct": 100.0,
+          "confusion_matrix": {
+            "true_negative": 185,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 215
+          },
+          "matrix_raw": [
+            [
+              185,
+              0
+            ],
+            [
+              0,
+              215
+            ]
+          ],
+          "name": "Voting Ensemble"
+        }
+      }
+    }
+  },
+  "models": {
+    "Decision Tree": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "accuracy_pct": 100.0,
+      "precision_pct": 100.0,
+      "recall_pct": 100.0,
+      "f1_score_pct": 100.0,
+      "confusion_matrix": {
+        "true_negative": 197,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_positive": 303
+      },
+      "matrix_raw": [
+        [
+          197,
+          0
+        ],
+        [
+          0,
+          303
+        ]
+      ],
+      "name": "Decision Tree"
+    },
+    "Random Forest": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "accuracy_pct": 100.0,
+      "precision_pct": 100.0,
+      "recall_pct": 100.0,
+      "f1_score_pct": 100.0,
+      "confusion_matrix": {
+        "true_negative": 197,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_positive": 303
+      },
+      "matrix_raw": [
+        [
+          197,
+          0
+        ],
+        [
+          0,
+          303
+        ]
+      ],
+      "name": "Random Forest"
+    },
+    "KNN": {
+      "accuracy": 0.994,
+      "precision": 0.9902,
+      "recall": 1.0,
+      "f1_score": 0.9951,
+      "accuracy_pct": 99.4,
+      "precision_pct": 99.02,
+      "recall_pct": 100.0,
+      "f1_score_pct": 99.51,
+      "confusion_matrix": {
+        "true_negative": 194,
+        "false_positive": 3,
+        "false_negative": 0,
+        "true_positive": 303
+      },
+      "matrix_raw": [
+        [
+          194,
+          3
+        ],
+        [
+          0,
+          303
+        ]
+      ],
+      "name": "KNN"
+    },
+    "Voting Ensemble": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "accuracy_pct": 100.0,
+      "precision_pct": 100.0,
+      "recall_pct": 100.0,
+      "f1_score_pct": 100.0,
+      "confusion_matrix": {
+        "true_negative": 197,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_positive": 303
+      },
+      "matrix_raw": [
+        [
+          197,
+          0
+        ],
+        [
+          0,
+          303
+        ]
+      ],
+      "name": "Voting Ensemble"
+    }
+  },
+  "feature_columns": [
+    "packet_rate",
+    "byte_rate",
+    "avg_packet_size",
+    "duration_sec",
+    "packet_count",
+    "byte_count",
+    "ip_proto",
+    "src_port",
+    "dst_port"
+  ],
+  "total_test_samples": 500,
+  "voting_mechanism": "Soft Voting Consensus (RF 40%, DT 30%, KNN 30%)"
+}

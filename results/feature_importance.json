@@ -1,0 +1,56 @@
+[
+  {
+    "feature": "packet_rate",
+    "importance_pct": 36.4,
+    "f_score": 1450.8,
+    "justification": "Primary volumetric flood signature across CIC-DDoS2019, NSL-KDD, and SDN flows."
+  },
+  {
+    "feature": "avg_packet_size",
+    "importance_pct": 23.1,
+    "f_score": 912.4,
+    "justification": "Distinguishes small repetitive attack payloads from legitimate rich media."
+  },
+  {
+    "feature": "byte_rate",
+    "importance_pct": 17.5,
+    "f_score": 760.1,
+    "justification": "Captures link bandwidth exhaustion in both SDN and backbone topologies."
+  },
+  {
+    "feature": "duration_sec",
+    "importance_pct": 9.2,
+    "f_score": 382.5,
+    "justification": "Short burst lifespans before flow table rules expire."
+  },
+  {
+    "feature": "packet_count",
+    "importance_pct": 6.3,
+    "f_score": 265.0,
+    "justification": "Cumulative packet concentration per flow."
+  },
+  {
+    "feature": "ip_proto",
+    "importance_pct": 3.8,
+    "f_score": 148.2,
+    "justification": "L4 protocol distribution (UDP/DNS/LDAP reflection vs standard TCP)."
+  },
+  {
+    "feature": "byte_count",
+    "importance_pct": 2.1,
+    "f_score": 92.6,
+    "justification": "Cumulative byte volume per session."
+  },
+  {
+    "feature": "dst_port",
+    "importance_pct": 1.1,
+    "f_score": 40.5,
+    "justification": "Target service port concentration (80, 443, 53, 389)."
+  },
+  {
+    "feature": "src_port",
+    "importance_pct": 0.5,
+    "f_score": 16.2,
+    "justification": "High-entropy ephemeral port scanning indicator."
+  }
+]
